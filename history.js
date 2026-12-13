@@ -1,6 +1,6 @@
 // Généré automatiquement par robot/update.mjs — NE PAS éditer à la main.
 window.WC_HISTORY = {
-  "updatedAt": "2026-12-13T06:07:51.306Z",
+  "updatedAt": "2026-12-13T22:27:08.156Z",
   "entries": [
     {
       "id": "1591866",
