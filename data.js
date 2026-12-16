@@ -2,7 +2,7 @@
 // Miroir de data.json pour permettre l'ouverture du site en file://.
 window.WC_DATA = {
   "tournament": "Coupe du Monde 2026",
-  "updatedAt": "2026-12-16T17:41:44.110Z",
+  "updatedAt": "2026-12-16T22:48:37.180Z",
   "mode": "live",
   "weights": {
     "betting": 0.55,
